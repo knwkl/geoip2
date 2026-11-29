@@ -1,11 +1,10 @@
 # SN IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-28T06:26:18+00:00
-# Total: 180 rules
+# Updated: 2026-11-29T05:45:46+00:00
+# Total: 179 rules
 #
 IP-CIDR,5.62.63.108/30
 IP-CIDR,41.82.0.0/15
-IP-CIDR,41.180.246.0/24
 IP-CIDR,41.194.26.128/25
 IP-CIDR,41.208.128.0/18
 IP-CIDR,41.214.0.0/17

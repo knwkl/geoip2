@@ -1,11 +1,10 @@
 # MR IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-28T06:26:18+00:00
-# Total: 90 rules
+# Updated: 2026-11-29T05:45:46+00:00
+# Total: 89 rules
 #
 IP-CIDR,5.62.63.4/30
 IP-CIDR,41.138.128.0/19
-IP-CIDR,41.180.240.0/24
 IP-CIDR,41.188.64.0/18
 IP-CIDR,41.194.19.16/30
 IP-CIDR,41.221.221.0/24
