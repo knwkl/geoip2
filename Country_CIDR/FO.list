@@ -1,6 +1,6 @@
 # FO IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-29T05:45:46+00:00
+# Updated: 2026-11-30T06:22:35+00:00
 # Total: 103 rules
 #
 IP-CIDR,5.62.62.128/30

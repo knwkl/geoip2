@@ -1,7 +1,7 @@
 # LV IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-29T05:45:46+00:00
-# Total: 958 rules
+# Updated: 2026-11-30T06:22:35+00:00
+# Total: 959 rules
 #
 IP-CIDR6,2001:470:0:47d::2/128
 IP-CIDR6,2001:470:1:69d::2/128
@@ -903,7 +903,8 @@ IP-CIDR6,2a12:f382:5400::/40
 IP-CIDR6,2a13:240:5::/48
 IP-CIDR6,2a13:240:3500::/40
 IP-CIDR6,2a13:240:4800::/40
-IP-CIDR6,2a13:4ac0:3c::/46
+IP-CIDR6,2a13:4ac0:3d::/48
+IP-CIDR6,2a13:4ac0:3e::/47
 IP-CIDR6,2a13:4ac0:40::/42
 IP-CIDR6,2a13:4ac0:80::/41
 IP-CIDR6,2a13:4ac0:100::/40
