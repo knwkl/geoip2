@@ -1,6 +1,6 @@
 # ZA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-30T06:22:35+00:00
+# Updated: 2026-12-01T14:26:26+00:00
 # Total: 4423 rules
 #
 IP-CIDR6,2001:470:0:46f::1/128
@@ -4410,13 +4410,13 @@ IP-CIDR6,2c0f:feb0:15::/48
 IP-CIDR6,2c0f:feb0:1e::/47
 IP-CIDR6,2c0f:feb0:20::/48
 IP-CIDR6,2c0f:feb0:2c::/48
+IP-CIDR6,2c0f:feb0:2d::/56
 IP-CIDR6,2c0f:feb0:2f::/48
 IP-CIDR6,2c0f:feb0:30::/46
 IP-CIDR6,2c0f:feb0:34::/48
 IP-CIDR6,2c0f:feb1:3::/48
 IP-CIDR6,2c0f:feb1:8::/48
-IP-CIDR6,2c0f:feb1:f::/48
-IP-CIDR6,2c0f:feb1:1d::/48
+IP-CIDR6,2c0f:feb1:1a::/48
 IP-CIDR6,2c0f:fed8::/32
 IP-CIDR6,2c0f:ff08::/32
 IP-CIDR6,2c0f:ff30::/32

@@ -1,7 +1,7 @@
 # UG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-11-30T06:22:35+00:00
-# Total: 651 rules
+# Updated: 2026-12-01T14:26:26+00:00
+# Total: 652 rules
 #
 IP-CIDR6,2001:43b8:0:20c::/128
 IP-CIDR6,2001:43b8:0:20e::5/128
@@ -250,9 +250,7 @@ IP-CIDR6,2c0f:ff18:2000::/35
 IP-CIDR6,2c0f:ff18:4000::/34
 IP-CIDR6,2c0f:ff18:8000::/33
 IP-CIDR6,2c0f:ff98::/32
-IP-CIDR6,2c0f:ffa0:2::/126
-IP-CIDR6,2c0f:ffa0:2::4/127
-IP-CIDR6,2c0f:ffa0:2::7/128
+IP-CIDR6,2c0f:ffa0:2::/125
 IP-CIDR6,2c0f:ffa0:2::8/128
 IP-CIDR6,2c0f:ffa0:2::a/127
 IP-CIDR6,2c0f:ffa0:2::c/126
@@ -333,7 +331,10 @@ IP-CIDR6,2c0f:ffa0:2:2000::/51
 IP-CIDR6,2c0f:ffa0:2:4000::/50
 IP-CIDR6,2c0f:ffa0:2:8000::/49
 IP-CIDR6,2c0f:ffa0:3::/48
-IP-CIDR6,2c0f:ffa0:4::/48
+IP-CIDR6,2c0f:ffa0:4::5/128
+IP-CIDR6,2c0f:ffa0:4::6/128
+IP-CIDR6,2c0f:ffa0:4::9/128
+IP-CIDR6,2c0f:ffa0:4::a/128
 IP-CIDR6,2c0f:ffa0:10::/48
 IP-CIDR6,2c0f:ffa0:12::/47
 IP-CIDR6,2c0f:ffa0:14::/46
