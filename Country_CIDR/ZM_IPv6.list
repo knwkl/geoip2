@@ -1,7 +1,7 @@
 # ZM IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-01T14:26:26+00:00
-# Total: 111 rules
+# Updated: 2026-12-02T20:14:24+00:00
+# Total: 112 rules
 #
 IP-CIDR6,2001:43f8:140::/48
 IP-CIDR6,2001:43f8:aa0::/48
@@ -104,9 +104,10 @@ IP-CIDR6,2c0f:f830:8051::/48
 IP-CIDR6,2c0f:f938::/32
 IP-CIDR6,2c0f:fa10::/64
 IP-CIDR6,2c0f:fa10:0:801e::/64
+IP-CIDR6,2c0f:fa10:2:80f3::/64
 IP-CIDR6,2c0f:fa10:2:8104::/63
+IP-CIDR6,2c0f:fa10:2:8106::/64
 IP-CIDR6,2c0f:fa10:2:8114::/64
-IP-CIDR6,2c0f:fa10:2:8120::/59
 IP-CIDR6,2c0f:fa10:3:8069::/64
 IP-CIDR6,2c0f:fa10:4:8017::/64
 IP-CIDR6,2c0f:fcc8::/32

@@ -1,7 +1,7 @@
 # NI IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-01T14:26:26+00:00
-# Total: 96 rules
+# Updated: 2026-12-02T20:14:24+00:00
+# Total: 99 rules
 #
 IP-CIDR6,2001:3786:2929:300::/56
 IP-CIDR6,2401:b60:1a40::/44
@@ -86,6 +86,9 @@ IP-CIDR6,2a0d:2684:a5::/48
 IP-CIDR6,2a0f:1cc1:e500::/40
 IP-CIDR6,2a0f:ca80:1339:dd::/64
 IP-CIDR6,2a0f:ca80:1339:17f::/64
+IP-CIDR6,2a0f:ca81:b00b:115::/64
+IP-CIDR6,2a0f:ca81:b00b:11d::/64
+IP-CIDR6,2a0f:ca81:b00b:149::/64
 IP-CIDR6,2a10:500:aa00::/40
 IP-CIDR6,2a10:24c0:111c::/47
 IP-CIDR6,2a10:24c0:111e::/48

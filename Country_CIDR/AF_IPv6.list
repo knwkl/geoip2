@@ -1,7 +1,7 @@
 # AF IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-01T14:26:26+00:00
-# Total: 166 rules
+# Updated: 2026-12-02T20:14:24+00:00
+# Total: 165 rules
 #
 IP-CIDR6,2001:df0:d500::/48
 IP-CIDR6,2001:df2:6380::/48
@@ -62,7 +62,6 @@ IP-CIDR6,2403:3e40::/32
 IP-CIDR6,2404:6240::/32
 IP-CIDR6,2404:9b00::/32
 IP-CIDR6,2405:2240::/32
-IP-CIDR6,2405:b500:2a0:18::/64
 IP-CIDR6,2405:cd40::/32
 IP-CIDR6,2406:3940::/32
 IP-CIDR6,2406:5700::/32
