@@ -1,9 +1,8 @@
 # SS IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-02T20:14:24+00:00
-# Total: 78 rules
+# Updated: 2026-12-03T23:54:00+00:00
+# Total: 77 rules
 #
-IP-CIDR6,2001:43f8:13b1::52/128
 IP-CIDR6,2001:43f8:1a40::/47
 IP-CIDR6,2401:b60:1d60::/44
 IP-CIDR6,2602:814:ff3c::/46

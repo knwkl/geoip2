@@ -1,7 +1,7 @@
 # DZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-02T20:14:24+00:00
-# Total: 153 rules
+# Updated: 2026-12-03T23:54:00+00:00
+# Total: 154 rules
 #
 IP-CIDR6,2001:1b10:1003::/48
 IP-CIDR6,2001:4340::/32
@@ -127,6 +127,7 @@ IP-CIDR6,2a0a:6040:f6a::/48
 IP-CIDR6,2a0a:8f40:13::/48
 IP-CIDR6,2a0a:8f40:3c::/48
 IP-CIDR6,2a0d:2684:3d::/48
+IP-CIDR6,2a0d:d940:539::/48
 IP-CIDR6,2a0e:b107:23c8::/45
 IP-CIDR6,2a0f:1cc1:c500::/40
 IP-CIDR6,2a0f:1cc5:1f62::/48

@@ -1,7 +1,7 @@
 # NE IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-02T20:14:24+00:00
-# Total: 66 rules
+# Updated: 2026-12-03T23:54:00+00:00
+# Total: 67 rules
 #
 IP-CIDR6,2001:43fe:1800::/48
 IP-CIDR6,2001:43fe:3800::/48
@@ -49,6 +49,7 @@ IP-CIDR6,2a09:bac4:1500::/45
 IP-CIDR6,2a09:bac5:4d68::/45
 IP-CIDR6,2a09:bac6:4d68::/45
 IP-CIDR6,2a0d:2684:a2::/48
+IP-CIDR6,2a0d:d940:581::/48
 IP-CIDR6,2a0f:1cc1:d2a0::/44
 IP-CIDR6,2a10:24c0:d0a4::/47
 IP-CIDR6,2a10:24c0:d0a6::/48
