@@ -1,7 +1,7 @@
 # AU IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-03T23:54:00+00:00
-# Total: 28489 rules
+# Updated: 2026-12-04T13:03:21+00:00
+# Total: 28491 rules
 #
 IP-CIDR,1.0.0.0/24
 IP-CIDR,1.0.4.0/22
@@ -20,7 +20,9 @@ IP-CIDR,1.44.0.0/21
 IP-CIDR,1.44.8.0/21
 IP-CIDR,1.44.16.0/21
 IP-CIDR,1.44.24.0/21
-IP-CIDR,1.44.32.0/19
+IP-CIDR,1.44.32.0/20
+IP-CIDR,1.44.48.0/21
+IP-CIDR,1.44.56.0/21
 IP-CIDR,1.44.64.0/19
 IP-CIDR,1.44.96.0/24
 IP-CIDR,1.44.97.0/24

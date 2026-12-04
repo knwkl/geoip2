@@ -1,7 +1,7 @@
 # CZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-03T23:54:00+00:00
-# Total: 9403 rules
+# Updated: 2026-12-04T13:03:21+00:00
+# Total: 9414 rules
 #
 IP-CIDR6,2001:438:ffff::407d:180e/128
 IP-CIDR6,2001:470:0:6fb::2/128
@@ -5570,7 +5570,18 @@ IP-CIDR6,2a0e:acc0:1000::/36
 IP-CIDR6,2a0e:acc0:2000::/35
 IP-CIDR6,2a0e:acc0:4000::/34
 IP-CIDR6,2a0e:acc0:8000::/35
-IP-CIDR6,2a0e:acc0:a000::/37
+IP-CIDR6,2a0e:acc0:a000::/41
+IP-CIDR6,2a0e:acc0:a080::/42
+IP-CIDR6,2a0e:acc0:a0c0::/44
+IP-CIDR6,2a0e:acc0:a0d0::/48
+IP-CIDR6,2a0e:acc0:a0d1::/48
+IP-CIDR6,2a0e:acc0:a0d2::/47
+IP-CIDR6,2a0e:acc0:a0d4::/46
+IP-CIDR6,2a0e:acc0:a0d8::/45
+IP-CIDR6,2a0e:acc0:a0e0::/43
+IP-CIDR6,2a0e:acc0:a100::/40
+IP-CIDR6,2a0e:acc0:a200::/39
+IP-CIDR6,2a0e:acc0:a400::/38
 IP-CIDR6,2a0e:acc0:a800::/38
 IP-CIDR6,2a0e:acc0:ac00::/48
 IP-CIDR6,2a0e:acc0:ac01::/48
