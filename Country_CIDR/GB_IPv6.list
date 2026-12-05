@@ -1,6 +1,6 @@
 # GB IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-04T13:03:21+00:00
+# Updated: 2026-12-05T06:10:39+00:00
 # Total: 130063 rules
 #
 IP-CIDR6,2001:240:b64e:1800::/61

@@ -1,6 +1,6 @@
 # LU IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-04T13:03:21+00:00
+# Updated: 2026-12-05T06:10:39+00:00
 # Total: 2675 rules
 #
 IP-CIDR,2.18.250.0/24
