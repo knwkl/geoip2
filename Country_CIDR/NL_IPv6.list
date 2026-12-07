@@ -1,6 +1,6 @@
 # NL IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-06T05:56:45+00:00
+# Updated: 2026-12-07T06:24:10+00:00
 # Total: 146917 rules
 #
 IP-CIDR6,2000:678:d64:4663::/64

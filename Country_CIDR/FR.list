@@ -1,6 +1,6 @@
 # FR IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-06T05:56:45+00:00
+# Updated: 2026-12-07T06:24:10+00:00
 # Total: 66151 rules
 #
 IP-CIDR,1.178.73.32/27
