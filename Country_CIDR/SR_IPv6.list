@@ -1,6 +1,6 @@
 # SR IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-07T06:24:10+00:00
+# Updated: 2026-12-08T09:56:16+00:00
 # Total: 80 rules
 #
 IP-CIDR6,2400:cb00:236::/48

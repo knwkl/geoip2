@@ -1,7 +1,7 @@
 # BJ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-07T06:24:10+00:00
-# Total: 137 rules
+# Updated: 2026-12-08T09:56:16+00:00
+# Total: 121 rules
 #
 IP-CIDR6,2001:4320::/43
 IP-CIDR6,2001:4320:20::/44
@@ -102,22 +102,6 @@ IP-CIDR6,2c0f:53c0::/32
 IP-CIDR6,2c0f:6a80::/32
 IP-CIDR6,2c0f:e900::/32
 IP-CIDR6,2c0f:eb00:c00::/40
-IP-CIDR6,2c0f:ef78:c:1::/64
-IP-CIDR6,2c0f:ef78:c:2::/63
-IP-CIDR6,2c0f:ef78:c:4::/62
-IP-CIDR6,2c0f:ef78:c:8::/61
-IP-CIDR6,2c0f:ef78:c:10::/60
-IP-CIDR6,2c0f:ef78:c:20::/59
-IP-CIDR6,2c0f:ef78:c:40::/58
-IP-CIDR6,2c0f:ef78:c:80::/57
-IP-CIDR6,2c0f:ef78:c:100::/56
-IP-CIDR6,2c0f:ef78:c:200::/55
-IP-CIDR6,2c0f:ef78:c:400::/54
-IP-CIDR6,2c0f:ef78:c:800::/53
-IP-CIDR6,2c0f:ef78:c:1000::/52
-IP-CIDR6,2c0f:ef78:c:2000::/51
-IP-CIDR6,2c0f:ef78:c:4000::/50
-IP-CIDR6,2c0f:ef78:c:8000::/49
 IP-CIDR6,2c0f:f018::/32
 IP-CIDR6,2c0f:f188::/46
 IP-CIDR6,2c0f:f188:4::/47

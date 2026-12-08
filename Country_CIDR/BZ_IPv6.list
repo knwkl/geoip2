@@ -1,12 +1,13 @@
 # BZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-07T06:24:10+00:00
-# Total: 136 rules
+# Updated: 2026-12-08T09:56:16+00:00
+# Total: 137 rules
 #
 IP-CIDR6,2001:470:24:31c::/64
 IP-CIDR6,2001:470:1f05:616::/64
 IP-CIDR6,2001:470:ba48::/48
 IP-CIDR6,2001:470:d988::/48
+IP-CIDR6,2001:470:efce::/48
 IP-CIDR6,2001:470:fe82::/48
 IP-CIDR6,2001:3786:2929:200::/56
 IP-CIDR6,2401:b60:1160::/44

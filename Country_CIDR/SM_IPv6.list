@@ -1,7 +1,7 @@
 # SM IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-07T06:24:10+00:00
-# Total: 122 rules
+# Updated: 2026-12-08T09:56:16+00:00
+# Total: 123 rules
 #
 IP-CIDR6,2001:470:71:3fd::/64
 IP-CIDR6,2001:470:768d::/48
@@ -59,6 +59,7 @@ IP-CIDR6,2a02:26f7:bc48:d000::/52
 IP-CIDR6,2a02:26f7:bc49:4000::/64
 IP-CIDR6,2a02:7f60::/32
 IP-CIDR6,2a03:8b00::/32
+IP-CIDR6,2a04:1b00:80::/47
 IP-CIDR6,2a04:4e41:1328::/48
 IP-CIDR6,2a04:4e41:183e::/48
 IP-CIDR6,2a04:4e41:402c:b000::/52
