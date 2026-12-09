@@ -1,7 +1,7 @@
 # BT IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 257 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 256 rules
 #
 IP-CIDR6,2001:dea:4000::/48
 IP-CIDR6,2001:dea:4001::/48
@@ -251,7 +251,6 @@ IP-CIDR6,2a10:24c4:35c0::/43
 IP-CIDR6,2a10:24c4:35e0::/44
 IP-CIDR6,2a10:24c4:75c0::/43
 IP-CIDR6,2a10:24c4:75e0::/44
-IP-CIDR6,2a11:f144:2000::/36
 IP-CIDR6,2a12:f381:9f00::/40
 IP-CIDR6,2a12:f382:9f00::/40
 IP-CIDR6,2a13:241:500::/40

@@ -1,7 +1,7 @@
 # GA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 92 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 91 rules
 #
 IP-CIDR6,2001:43f8:1160::/48
 IP-CIDR6,2001:43f8:1161::/48
@@ -62,7 +62,6 @@ IP-CIDR6,2a10:24c4:1540::/43
 IP-CIDR6,2a10:24c4:1560::/44
 IP-CIDR6,2a10:24c4:5540::/43
 IP-CIDR6,2a10:24c4:5560::/44
-IP-CIDR6,2a11:f141:c000::/36
 IP-CIDR6,2a12:f381:c500::/40
 IP-CIDR6,2a12:f382:c500::/40
 IP-CIDR6,2a13:a5c3:d148::/46

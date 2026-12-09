@@ -1,7 +1,7 @@
 # LA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 194 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 193 rules
 #
 IP-CIDR6,2001:470:19:5ed::/64
 IP-CIDR6,2001:470:19:6ec::/64
@@ -187,7 +187,6 @@ IP-CIDR6,2a10:24c4:3700::/43
 IP-CIDR6,2a10:24c4:3720::/44
 IP-CIDR6,2a10:24c4:7700::/43
 IP-CIDR6,2a10:24c4:7720::/44
-IP-CIDR6,2a11:f145:4000::/36
 IP-CIDR6,2a12:f381:5e00::/40
 IP-CIDR6,2a12:f382:5e00::/40
 IP-CIDR6,2a13:241:2c00::/40

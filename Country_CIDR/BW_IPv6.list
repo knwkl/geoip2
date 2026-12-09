@@ -1,7 +1,7 @@
 # BW IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 158 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 157 rules
 #
 IP-CIDR6,2001:4328:0:16::/64
 IP-CIDR6,2001:4328:0:29::/64
@@ -76,7 +76,6 @@ IP-CIDR6,2a10:24c4:1180::/43
 IP-CIDR6,2a10:24c4:11a0::/44
 IP-CIDR6,2a10:24c4:5180::/43
 IP-CIDR6,2a10:24c4:51a0::/44
-IP-CIDR6,2a11:f140:d000::/36
 IP-CIDR6,2a12:f381:a100::/40
 IP-CIDR6,2a12:f382:a100::/40
 IP-CIDR6,2a13:241:800::/40

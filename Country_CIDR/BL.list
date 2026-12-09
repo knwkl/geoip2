@@ -1,6 +1,6 @@
 # BL IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
+# Updated: 2026-12-09T09:50:09+00:00
 # Total: 95 rules
 #
 IP-CIDR,5.187.124.85/32

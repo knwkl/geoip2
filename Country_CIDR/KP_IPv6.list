@@ -1,7 +1,7 @@
 # KP IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 120 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 119 rules
 #
 IP-CIDR6,2401:b60:12d0::/44
 IP-CIDR6,2401:b60:1780::/44
@@ -87,7 +87,6 @@ IP-CIDR6,2a10:24c4:38c0::/43
 IP-CIDR6,2a10:24c4:38e0::/44
 IP-CIDR6,2a10:24c4:78c0::/43
 IP-CIDR6,2a10:24c4:78e0::/44
-IP-CIDR6,2a11:f145::/36
 IP-CIDR6,2a12:bec0:160::/48
 IP-CIDR6,2a12:bec4:1110::/44
 IP-CIDR6,2a12:bec4:13f2::/48

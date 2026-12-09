@@ -1,7 +1,7 @@
 # TG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 136 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 135 rules
 #
 IP-CIDR6,2001:978:2:21::f3:17/128
 IP-CIDR6,2001:43f8:d10::/47
@@ -68,7 +68,6 @@ IP-CIDR6,2a10:24c4:1ca0::/44
 IP-CIDR6,2a10:24c4:5c80::/43
 IP-CIDR6,2a10:24c4:5ca0::/44
 IP-CIDR6,2a10:ccc1:10e::/48
-IP-CIDR6,2a11:f143:a000::/36
 IP-CIDR6,2a12:f381:e600::/40
 IP-CIDR6,2a12:f382:e600::/40
 IP-CIDR6,2a13:241:5300::/40

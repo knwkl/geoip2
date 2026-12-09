@@ -1,7 +1,7 @@
 # ZW IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 553 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 552 rules
 #
 IP-CIDR6,2001:470:1d:43d::/64
 IP-CIDR6,2001:470:1f1f:56::/64
@@ -530,7 +530,6 @@ IP-CIDR6,2a10:24c4:1d60::/44
 IP-CIDR6,2a10:24c4:5d40::/43
 IP-CIDR6,2a10:24c4:5d60::/44
 IP-CIDR6,2a10:4640:3::/48
-IP-CIDR6,2a11:f143:e000::/36
 IP-CIDR6,2a12:f381:600::/40
 IP-CIDR6,2a12:f382:600::/40
 IP-CIDR6,2a13:a5c3:d1cc::/46

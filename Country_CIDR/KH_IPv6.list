@@ -1,7 +1,7 @@
 # KH IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 714 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 713 rules
 #
 IP-CIDR6,2001:470:0:5b2::/64
 IP-CIDR6,2001:470:1:eb2::/64
@@ -707,7 +707,6 @@ IP-CIDR6,2a10:24c4:3660::/44
 IP-CIDR6,2a10:24c4:7640::/43
 IP-CIDR6,2a10:24c4:7660::/44
 IP-CIDR6,2a10:fa81:1874::/48
-IP-CIDR6,2a11:f144:5000::/36
 IP-CIDR6,2a12:f381:6900::/40
 IP-CIDR6,2a12:f382:6900::/40
 IP-CIDR6,2a13:241:b00::/40

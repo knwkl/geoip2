@@ -1,7 +1,7 @@
 # GW IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 72 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 71 rules
 #
 IP-CIDR6,2401:b60:15c0::/44
 IP-CIDR6,2602:814:fd70::/46
@@ -67,7 +67,6 @@ IP-CIDR6,2a10:24c4:1640::/43
 IP-CIDR6,2a10:24c4:1660::/44
 IP-CIDR6,2a10:24c4:5640::/43
 IP-CIDR6,2a10:24c4:5660::/44
-IP-CIDR6,2a11:f142::/36
 IP-CIDR6,2a12:f381:7a00::/40
 IP-CIDR6,2a12:f382:7a00::/40
 IP-CIDR6,2a13:a5c3:d14c::/46

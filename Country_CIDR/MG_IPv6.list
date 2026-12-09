@@ -1,7 +1,7 @@
 # MG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 185 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 184 rules
 #
 IP-CIDR6,2001:4398::/37
 IP-CIDR6,2001:4398:800::/38
@@ -175,7 +175,6 @@ IP-CIDR6,2a10:24c4:1780::/43
 IP-CIDR6,2a10:24c4:17a0::/44
 IP-CIDR6,2a10:24c4:5780::/43
 IP-CIDR6,2a10:24c4:57a0::/44
-IP-CIDR6,2a11:f142:6000::/36
 IP-CIDR6,2a12:bec0:411::/48
 IP-CIDR6,2a12:f381:4d00::/40
 IP-CIDR6,2a12:f382:4d00::/40

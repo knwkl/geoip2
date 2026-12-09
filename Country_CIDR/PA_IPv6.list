@@ -1,7 +1,7 @@
 # PA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 1580 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 1581 rules
 #
 IP-CIDR6,2001:470:19:552::/64
 IP-CIDR6,2001:470:24:31a::/64
@@ -1517,6 +1517,7 @@ IP-CIDR6,2a0f:2747:f400::/38
 IP-CIDR6,2a0f:2747:f800::/37
 IP-CIDR6,2a0f:85c1:dd9::/54
 IP-CIDR6,2a0f:85c1:dd9:401::/64
+IP-CIDR6,2a0f:85c1:dd9:402::/64
 IP-CIDR6,2a0f:85c1:dd9:404::/62
 IP-CIDR6,2a0f:85c1:dd9:408::/61
 IP-CIDR6,2a0f:85c1:dd9:410::/60

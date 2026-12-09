@@ -1,7 +1,7 @@
 # LK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 657 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 656 rules
 #
 IP-CIDR6,2001:d30:9::/48
 IP-CIDR6,2001:d30:109::/48
@@ -651,7 +651,6 @@ IP-CIDR6,2a10:24c4:3960::/44
 IP-CIDR6,2a10:24c4:7940::/43
 IP-CIDR6,2a10:24c4:7960::/44
 IP-CIDR6,2a10:fa81:1881::/48
-IP-CIDR6,2a11:f146:1000::/36
 IP-CIDR6,2a12:f381:5900::/40
 IP-CIDR6,2a12:f382:5900::/40
 IP-CIDR6,2a13:241:4e00::/40

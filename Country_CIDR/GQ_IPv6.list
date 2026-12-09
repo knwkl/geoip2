@@ -1,7 +1,7 @@
 # GQ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 175 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 174 rules
 #
 IP-CIDR6,2401:b60:1420::/44
 IP-CIDR6,2602:814:fd5c::/46
@@ -62,7 +62,6 @@ IP-CIDR6,2a10:24c4:1400::/43
 IP-CIDR6,2a10:24c4:1420::/44
 IP-CIDR6,2a10:24c4:5400::/43
 IP-CIDR6,2a10:24c4:5420::/44
-IP-CIDR6,2a11:f141:9000::/36
 IP-CIDR6,2a12:f381:cf00::/40
 IP-CIDR6,2a12:f382:cf00::/40
 IP-CIDR6,2a13:a5c3:d13c::/46

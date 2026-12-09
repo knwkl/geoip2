@@ -1,7 +1,7 @@
 # GH IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 389 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 388 rules
 #
 IP-CIDR6,2001:7f8:b6:5::/64
 IP-CIDR6,2001:15d8:2:20::/64
@@ -189,7 +189,6 @@ IP-CIDR6,2a10:24c4:15e0::/44
 IP-CIDR6,2a10:24c4:55c0::/43
 IP-CIDR6,2a10:24c4:55e0::/44
 IP-CIDR6,2a10:fa81:1851::/48
-IP-CIDR6,2a11:f141:e000::/36
 IP-CIDR6,2a12:f381:ca00::/40
 IP-CIDR6,2a12:f382:ca00::/40
 IP-CIDR6,2a13:241:1b00::/40

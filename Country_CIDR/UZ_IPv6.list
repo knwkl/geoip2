@@ -1,7 +1,7 @@
 # UZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 283 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 282 rules
 #
 IP-CIDR6,2001:678:188::/48
 IP-CIDR6,2001:678:114c::/48
@@ -249,7 +249,6 @@ IP-CIDR6,2a10:8ec0:2000::/35
 IP-CIDR6,2a10:8ec0:4000::/34
 IP-CIDR6,2a10:8ec0:8000::/33
 IP-CIDR6,2a10:fa81:18ea::/48
-IP-CIDR6,2a11:f146:8000::/36
 IP-CIDR6,2a12:5080::/29
 IP-CIDR6,2a12:6b40::/29
 IP-CIDR6,2a12:f381:f400::/40

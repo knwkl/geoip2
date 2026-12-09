@@ -1,7 +1,7 @@
 # KW IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-08T09:56:16+00:00
-# Total: 199 rules
+# Updated: 2026-12-09T09:50:09+00:00
+# Total: 198 rules
 #
 IP-CIDR6,2001:470:19:58f::/64
 IP-CIDR6,2001:470:19:c1d::/64
@@ -196,7 +196,6 @@ IP-CIDR6,2a10:24c4:66e0::/44
 IP-CIDR6,2a10:be80::/29
 IP-CIDR6,2a10:fa81:187a::/48
 IP-CIDR6,2a11:6240::/29
-IP-CIDR6,2a11:f145:2000::/36
 IP-CIDR6,2a13:241:2a00::/40
 IP-CIDR6,2a13:3740::/29
 IP-CIDR6,2a13:a5c3:d45c::/46
