@@ -1,6 +1,6 @@
 # AZ IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-09T09:50:09+00:00
+# Updated: 2026-12-10T13:08:46+00:00
 # Total: 998 rules
 #
 IP-CIDR,5.44.32.0/21

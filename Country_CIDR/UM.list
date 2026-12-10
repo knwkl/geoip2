@@ -1,6 +1,6 @@
 # UM IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-09T09:50:09+00:00
+# Updated: 2026-12-10T13:08:46+00:00
 # Total: 15 rules
 #
 IP-CIDR,104.28.13.151/32
