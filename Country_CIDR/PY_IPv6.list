@@ -1,7 +1,7 @@
 # PY IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-10T13:08:46+00:00
-# Total: 842 rules
+# Updated: 2026-12-11T13:48:18+00:00
+# Total: 840 rules
 #
 IP-CIDR6,2001:1320::/32
 IP-CIDR6,2001:13c7:6013::9/128
@@ -798,8 +798,6 @@ IP-CIDR6,2a09:bac0:1000:1257::/64
 IP-CIDR6,2a09:bac0:1000:13c5::/64
 IP-CIDR6,2a09:bac0:1000:1c11::/64
 IP-CIDR6,2a09:bac0:1000:1c12::/64
-IP-CIDR6,2a09:bac0:1000:1c3b::/64
-IP-CIDR6,2a09:bac0:1000:1c3d::/64
 IP-CIDR6,2a09:bac0:1001:529::/64
 IP-CIDR6,2a09:bac1:5f00::/64
 IP-CIDR6,2a09:bac1:5f00:8::/64

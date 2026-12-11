@@ -1,7 +1,7 @@
 # MU IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-10T13:08:46+00:00
-# Total: 9303 rules
+# Updated: 2026-12-11T13:48:18+00:00
+# Total: 9308 rules
 #
 IP-CIDR6,2001:470:1f13:72::/64
 IP-CIDR6,2001:470:1f13:eed::/64
@@ -3412,7 +3412,12 @@ IP-CIDR6,2c0f:1ec4::/30
 IP-CIDR6,2c0f:1ec8::/29
 IP-CIDR6,2c0f:1ed0::/28
 IP-CIDR6,2c0f:1ee0::/27
-IP-CIDR6,2c0f:1f00::/26
+IP-CIDR6,2c0f:1f00::/27
+IP-CIDR6,2c0f:1f21::/32
+IP-CIDR6,2c0f:1f22::/31
+IP-CIDR6,2c0f:1f24::/30
+IP-CIDR6,2c0f:1f28::/29
+IP-CIDR6,2c0f:1f30::/28
 IP-CIDR6,2c0f:1f41::/32
 IP-CIDR6,2c0f:1f42::/31
 IP-CIDR6,2c0f:1f44::/30

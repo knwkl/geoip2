@@ -1,7 +1,7 @@
 # KN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-10T13:08:46+00:00
-# Total: 136 rules
+# Updated: 2026-12-11T13:48:18+00:00
+# Total: 122 rules
 #
 IP-CIDR6,2401:b60:1bf0::/44
 IP-CIDR6,2602:814:fddc::/46
@@ -114,21 +114,7 @@ IP-CIDR6,2a0e:ad81:8800::/37
 IP-CIDR6,2a0e:ad81:9000::/36
 IP-CIDR6,2a0e:ad81:a000::/35
 IP-CIDR6,2a0e:ad81:c000::/34
-IP-CIDR6,2a0e:ad82:1::/48
-IP-CIDR6,2a0e:ad82:2::/47
-IP-CIDR6,2a0e:ad82:4::/46
-IP-CIDR6,2a0e:ad82:8::/45
-IP-CIDR6,2a0e:ad82:10::/44
-IP-CIDR6,2a0e:ad82:20::/43
-IP-CIDR6,2a0e:ad82:40::/42
-IP-CIDR6,2a0e:ad82:80::/41
-IP-CIDR6,2a0e:ad82:100::/40
-IP-CIDR6,2a0e:ad82:200::/39
-IP-CIDR6,2a0e:ad82:400::/38
-IP-CIDR6,2a0e:ad82:800::/37
-IP-CIDR6,2a0e:ad82:1000::/36
-IP-CIDR6,2a0e:ad82:2000::/35
-IP-CIDR6,2a0e:ad82:4000::/34
+IP-CIDR6,2a0e:ad82::/33
 IP-CIDR6,2a0e:ad83:8000::/33
 IP-CIDR6,2a0f:1cc1:e820::/44
 IP-CIDR6,2a10:24c0:c462::/48
