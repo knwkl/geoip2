@@ -1,7 +1,7 @@
 # LU IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-11T13:48:18+00:00
-# Total: 2465 rules
+# Updated: 2026-12-12T13:46:14+00:00
+# Total: 2463 rules
 #
 IP-CIDR6,2001:470:0:3a7::2/128
 IP-CIDR6,2001:470:0:4e8::1/128
@@ -1964,8 +1964,6 @@ IP-CIDR6,2a0d:dc0::/29
 IP-CIDR6,2a0d:2684:86::/48
 IP-CIDR6,2a0d:3341:e600::/40
 IP-CIDR6,2a0d:9b00::/32
-IP-CIDR6,2a0d:d904:53::/48
-IP-CIDR6,2a0d:d904:c100::/44
 IP-CIDR6,2a0d:d904:c1f0::/48
 IP-CIDR6,2a0d:d940:56c::/48
 IP-CIDR6,2a0d:dc00::/29

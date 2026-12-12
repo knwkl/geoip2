@@ -1,7 +1,7 @@
 # KE IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-11T13:48:18+00:00
-# Total: 2187 rules
+# Updated: 2026-12-12T13:46:14+00:00
+# Total: 2186 rules
 #
 IP-CIDR6,2001:470:0:a6::/64
 IP-CIDR6,2001:470:0:338::/64
@@ -2043,7 +2043,6 @@ IP-CIDR6,2c0f:ffa0:0:2000::/51
 IP-CIDR6,2c0f:ffa0:0:4000::/50
 IP-CIDR6,2c0f:ffa0:0:8000::/49
 IP-CIDR6,2c0f:ffa0:1::/48
-IP-CIDR6,2c0f:ffa0:2::9/128
 IP-CIDR6,2c0f:ffa0:4::/126
 IP-CIDR6,2c0f:ffa0:4::4/128
 IP-CIDR6,2c0f:ffa0:4::7/128

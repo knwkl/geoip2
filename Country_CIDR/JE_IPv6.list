@@ -1,7 +1,7 @@
 # JE IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-11T13:48:18+00:00
-# Total: 453 rules
+# Updated: 2026-12-12T13:46:14+00:00
+# Total: 457 rules
 #
 IP-CIDR6,2001:470:19:59::/64
 IP-CIDR6,2001:470:24:383::/64
@@ -44,7 +44,11 @@ IP-CIDR6,2606:54c3:0:127a::/64
 IP-CIDR6,2a00:f180::/32
 IP-CIDR6,2a01:a400::/29
 IP-CIDR6,2a01:e281:aa00::/41
-IP-CIDR6,2a01:e281:aa80::/43
+IP-CIDR6,2a01:e281:aa80::/46
+IP-CIDR6,2a01:e281:aa84::/47
+IP-CIDR6,2a01:e281:aa86::/48
+IP-CIDR6,2a01:e281:aa88::/45
+IP-CIDR6,2a01:e281:aa90::/44
 IP-CIDR6,2a01:e281:aaa0::/44
 IP-CIDR6,2a01:e281:aab0::/48
 IP-CIDR6,2a01:e281:aab5::/48
