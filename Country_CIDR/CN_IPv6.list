@@ -1,7 +1,7 @@
 # CN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-12T13:46:14+00:00
-# Total: 50809 rules
+# Updated: 2026-12-13T11:49:05+00:00
+# Total: 50810 rules
 #
 IP-CIDR6,2001:250::/47
 IP-CIDR6,2001:250:2::/48
@@ -49566,7 +49566,8 @@ IP-CIDR6,2a0f:1cc5:1300::/44
 IP-CIDR6,2a0f:1cc5:1320::/43
 IP-CIDR6,2a0f:1cc5:1340::/42
 IP-CIDR6,2a0f:1cc5:1380::/41
-IP-CIDR6,2a0f:1cc5:1400::/39
+IP-CIDR6,2a0f:1cc5:1400::/40
+IP-CIDR6,2a0f:1cc5:1500::/40
 IP-CIDR6,2a0f:1cc5:1600:156:4910::/80
 IP-CIDR6,2a0f:1cc5:1600:156:6110::/80
 IP-CIDR6,2a0f:1cc5:1906::/47

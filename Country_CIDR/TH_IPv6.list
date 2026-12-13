@@ -1,7 +1,7 @@
 # TH IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-12T13:46:14+00:00
-# Total: 5499 rules
+# Updated: 2026-12-13T11:49:05+00:00
+# Total: 5497 rules
 #
 IP-CIDR6,2001:218:0:2000::f2/128
 IP-CIDR6,2001:218:0:2000::13e/128
@@ -5132,9 +5132,7 @@ IP-CIDR6,2a05:dfc3:f721::/48
 IP-CIDR6,2a05:dfc3:f722::/47
 IP-CIDR6,2a05:dfc3:f724::/46
 IP-CIDR6,2a05:dfc3:f728::/45
-IP-CIDR6,2a05:dfc3:f740::/44
-IP-CIDR6,2a05:dfc3:f750::/44
-IP-CIDR6,2a05:dfc3:f760::/43
+IP-CIDR6,2a05:dfc3:f740::/42
 IP-CIDR6,2a05:dfc3:f780::/41
 IP-CIDR6,2a06:1281:80::/44
 IP-CIDR6,2a06:3b80:23::/48
