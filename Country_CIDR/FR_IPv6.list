@@ -1,7 +1,7 @@
 # FR IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-13T11:49:05+00:00
-# Total: 51183 rules
+# Updated: 2026-12-14T12:36:07+00:00
+# Total: 51182 rules
 #
 IP-CIDR6,2001:218:0:4000::41/128
 IP-CIDR6,2001:218:0:4000::42/128
@@ -45146,8 +45146,7 @@ IP-CIDR6,2a09:bb80::/29
 IP-CIDR6,2a09:be40:3600::/40
 IP-CIDR6,2a09:be40:b200::/40
 IP-CIDR6,2a09:c6c0::/29
-IP-CIDR6,2a09:ca00::/48
-IP-CIDR6,2a09:ca00:1::/48
+IP-CIDR6,2a09:ca00::/47
 IP-CIDR6,2a09:ca00:2::/47
 IP-CIDR6,2a09:ca00:4::/46
 IP-CIDR6,2a09:ca00:8::/45

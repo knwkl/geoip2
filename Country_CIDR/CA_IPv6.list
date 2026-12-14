@@ -1,7 +1,7 @@
 # CA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-13T11:49:05+00:00
-# Total: 26538 rules
+# Updated: 2026-12-14T12:36:07+00:00
+# Total: 26537 rules
 #
 IP-CIDR6,2001:410::/40
 IP-CIDR6,2001:410:100::/47
@@ -8520,8 +8520,7 @@ IP-CIDR6,2602:f32a:a2::/47
 IP-CIDR6,2602:f32a:a4::/46
 IP-CIDR6,2602:f32a:a8::/45
 IP-CIDR6,2602:f32a:b0::/44
-IP-CIDR6,2602:f32a:c0::/44
-IP-CIDR6,2602:f32a:d0::/44
+IP-CIDR6,2602:f32a:c0::/43
 IP-CIDR6,2602:f32a:e0::/43
 IP-CIDR6,2602:f332::/40
 IP-CIDR6,2602:f350:1::/48

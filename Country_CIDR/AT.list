@@ -1,6 +1,6 @@
 # AT IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-13T11:49:05+00:00
+# Updated: 2026-12-14T12:36:07+00:00
 # Total: 9734 rules
 #
 IP-CIDR,2.16.16.0/24
