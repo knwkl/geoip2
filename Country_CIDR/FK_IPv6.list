@@ -1,7 +1,7 @@
 # FK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-14T12:36:07+00:00
-# Total: 61 rules
+# Updated: 2026-12-15T18:27:37+00:00
+# Total: 62 rules
 #
 IP-CIDR6,2401:b60:1460::/44
 IP-CIDR6,2602:814:fd1c::/46
@@ -62,5 +62,6 @@ IP-CIDR6,2a10:24c4:e6c0::/44
 IP-CIDR6,2a10:fa81:1847::/48
 IP-CIDR6,2a12:f381:c200::/40
 IP-CIDR6,2a12:f382:c200::/40
+IP-CIDR6,2a13:9500:1e4:32f::/64
 IP-CIDR6,2a14:2d45:4700::/40
 IP-CIDR6,2a14:67c2:818::/48

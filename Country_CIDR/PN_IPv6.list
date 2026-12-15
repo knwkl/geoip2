@@ -1,7 +1,7 @@
 # PN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-14T12:36:07+00:00
-# Total: 30 rules
+# Updated: 2026-12-15T18:27:37+00:00
+# Total: 31 rules
 #
 IP-CIDR6,2401:b60:1b40::/44
 IP-CIDR6,2406:2d40:a500::/40
@@ -24,6 +24,7 @@ IP-CIDR6,2a09:bac4:598::/45
 IP-CIDR6,2a09:bac4:1598::/45
 IP-CIDR6,2a0d:2684:b5::/48
 IP-CIDR6,2a0e:4001:9ff:b0::/64
+IP-CIDR6,2a0e:4003:bb79:62f3::/64
 IP-CIDR6,2a0f:1cc1:fe20::/44
 IP-CIDR6,2a10:24c0:4444::/48
 IP-CIDR6,2a10:24c0:63c4::/48
