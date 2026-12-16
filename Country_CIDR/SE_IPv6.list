@@ -1,7 +1,7 @@
 # SE IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-15T18:27:37+00:00
-# Total: 53413 rules
+# Updated: 2026-12-16T11:04:35+00:00
+# Total: 53421 rules
 #
 IP-CIDR6,2001:418:0:5000::11b/128
 IP-CIDR6,2001:418:0:5000::6ea/127
@@ -51999,7 +51999,15 @@ IP-CIDR6,2a0d:bbc0:10::/44
 IP-CIDR6,2a0d:bbc0:20::/43
 IP-CIDR6,2a0d:bbc0:40::/42
 IP-CIDR6,2a0d:bbc0:80::/41
-IP-CIDR6,2a0d:bbc0:100::/40
+IP-CIDR6,2a0d:bbc0:100::/48
+IP-CIDR6,2a0d:bbc0:101::/48
+IP-CIDR6,2a0d:bbc0:102::/47
+IP-CIDR6,2a0d:bbc0:104::/46
+IP-CIDR6,2a0d:bbc0:108::/45
+IP-CIDR6,2a0d:bbc0:110::/44
+IP-CIDR6,2a0d:bbc0:120::/43
+IP-CIDR6,2a0d:bbc0:140::/42
+IP-CIDR6,2a0d:bbc0:180::/41
 IP-CIDR6,2a0d:bbc0:200::/39
 IP-CIDR6,2a0d:bbc0:400::/38
 IP-CIDR6,2a0d:bbc0:800::/37

@@ -1,7 +1,7 @@
 # TR IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-15T18:27:37+00:00
-# Total: 5487 rules
+# Updated: 2026-12-16T11:04:35+00:00
+# Total: 5488 rules
 #
 IP-CIDR6,2001:470:0:57f::/64
 IP-CIDR6,2001:470:0:6bc::/64
@@ -4626,7 +4626,8 @@ IP-CIDR6,2a0f:3e00::/29
 IP-CIDR6,2a0f:4340::/29
 IP-CIDR6,2a0f:4580::/29
 IP-CIDR6,2a0f:5581::/32
-IP-CIDR6,2a0f:5582::/31
+IP-CIDR6,2a0f:5582::/32
+IP-CIDR6,2a0f:5583::/32
 IP-CIDR6,2a0f:5584::/32
 IP-CIDR6,2a0f:5585:100::/40
 IP-CIDR6,2a0f:5585:200::/39
