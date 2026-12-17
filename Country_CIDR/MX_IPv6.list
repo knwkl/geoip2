@@ -1,6 +1,6 @@
 # MX IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-16T11:04:35+00:00
+# Updated: 2026-12-17T04:45:10+00:00
 # Total: 16196 rules
 #
 IP-CIDR6,2001:438:8000::b96/128
