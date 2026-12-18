@@ -1,11 +1,12 @@
 # SC IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-17T04:45:10+00:00
-# Total: 1259 rules
+# Updated: 2026-12-18T04:01:28+00:00
+# Total: 1260 rules
 #
 IP-CIDR6,2001:470:19:762::/64
 IP-CIDR6,2001:470:24:15c::/64
 IP-CIDR6,2001:470:24:8af::/64
+IP-CIDR6,2001:470:36:7fb::/64
 IP-CIDR6,2001:470:fb41::/48
 IP-CIDR6,2001:470:fd16::/48
 IP-CIDR6,2001:470:fe91::/48

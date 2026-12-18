@@ -1,7 +1,7 @@
 # BL IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-17T04:45:10+00:00
-# Total: 78 rules
+# Updated: 2026-12-18T04:01:28+00:00
+# Total: 81 rules
 #
 IP-CIDR6,2001:504:111::/48
 IP-CIDR6,2001:504:118::/48
@@ -25,6 +25,9 @@ IP-CIDR6,2606:54c3:0:b96::/64
 IP-CIDR6,2620:122:a080:100::/56
 IP-CIDR6,2620:139:7000::/40
 IP-CIDR6,2620:171:8a::/48
+IP-CIDR6,2a01:cb20:c001:aa00::/64
+IP-CIDR6,2a01:cb20:c009::/48
+IP-CIDR6,2a01:cb20:c012::/48
 IP-CIDR6,2a01:cb20:c014::/48
 IP-CIDR6,2a01:cb20:c01c::/48
 IP-CIDR6,2a01:cde0:108:3b00::/56

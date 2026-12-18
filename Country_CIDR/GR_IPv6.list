@@ -1,7 +1,7 @@
 # GR IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-17T04:45:10+00:00
-# Total: 2346 rules
+# Updated: 2026-12-18T04:01:28+00:00
+# Total: 2347 rules
 #
 IP-CIDR6,2001:470:0:2e2::/64
 IP-CIDR6,2001:470:0:74e::/64
@@ -2086,6 +2086,7 @@ IP-CIDR6,2a10:2f00:18b:2000::/51
 IP-CIDR6,2a10:2f00:18b:4000::/50
 IP-CIDR6,2a10:2f00:18b:8000::/49
 IP-CIDR6,2a10:2f00:19f::/48
+IP-CIDR6,2a10:4e80::/29
 IP-CIDR6,2a10:5040::/29
 IP-CIDR6,2a10:9300::/29
 IP-CIDR6,2a10:b980::/29
