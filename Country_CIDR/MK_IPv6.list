@@ -1,7 +1,7 @@
 # MK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-18T04:01:28+00:00
-# Total: 228 rules
+# Updated: 2026-12-19T03:57:57+00:00
+# Total: 229 rules
 #
 IP-CIDR6,2001:470:0:70d::2/128
 IP-CIDR6,2001:470:0:728::2/128
@@ -227,6 +227,7 @@ IP-CIDR6,2a13:c8c3:cf43::/48
 IP-CIDR6,2a13:c8c3:e805::/48
 IP-CIDR6,2a14:2680::/29
 IP-CIDR6,2a14:2d45:8f00::/40
+IP-CIDR6,2a14:2d84::/32
 IP-CIDR6,2a14:67c1:d106::/48
 IP-CIDR6,2a14:67c2:873::/48
 IP-CIDR6,2a14:7580:c300::/40

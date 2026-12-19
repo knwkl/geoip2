@@ -1,7 +1,7 @@
 # EG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-18T04:01:28+00:00
-# Total: 316 rules
+# Updated: 2026-12-19T03:57:57+00:00
+# Total: 317 rules
 #
 IP-CIDR6,2001:500:15:5500::/56
 IP-CIDR6,2001:3786:b10b:a00::/56
@@ -286,6 +286,7 @@ IP-CIDR6,2a13:9500:1e4:2f8::/64
 IP-CIDR6,2a13:a5c3:d138::/46
 IP-CIDR6,2a13:a5c7:2001::/48
 IP-CIDR6,2a13:a5c7:3121::/48
+IP-CIDR6,2a13:a5c7:31b1::/48
 IP-CIDR6,2a13:b487:500b::/48
 IP-CIDR6,2a14:940::/29
 IP-CIDR6,2a14:2d45:4000::/40

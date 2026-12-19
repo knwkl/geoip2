@@ -6,38 +6,38 @@
 
 ## Statistics
 
-**Last Updated:** 2026-12-18T04:01:28+00:00
+**Last Updated:** 2026-12-19T03:57:57+00:00
 
 ### Overall
 
 - **Total Countries/Regions with data:** 249
-- **Total IP CIDR blocks:** 3558582
+- **Total IP CIDR blocks:** 3559791
 
 ### Top 20 Countries by CIDR Count
 
 | Country Code | CIDR Count |
 | --- | --- |
-| US_IPv6 | 704232 |
-| US | 443035 |
-| NL_IPv6 | 165418 |
-| DE_IPv6 | 132372 |
-| AU_IPv6 | 110622 |
-| GB_IPv6 | 109157 |
-| DE | 99798 |
-| GB | 86750 |
-| FR | 63360 |
-| FI_IPv6 | 58094 |
-| SG_IPv6 | 55044 |
-| SE_IPv6 | 53445 |
-| CN_IPv6 | 50815 |
-| FR_IPv6 | 49682 |
-| NL | 47327 |
-| CA | 45225 |
-| UY_IPv6 | 43336 |
-| CN | 42592 |
-| JP_IPv6 | 39268 |
-| IN | 32790 |
+| US_IPv6 | 703614 |
+| US | 443448 |
+| NL_IPv6 | 165331 |
+| DE_IPv6 | 133066 |
+| AU_IPv6 | 110597 |
+| GB_IPv6 | 108903 |
+| DE | 99723 |
+| GB | 86754 |
+| FR | 63436 |
+| FI_IPv6 | 59111 |
+| SG_IPv6 | 55127 |
+| SE_IPv6 | 53519 |
+| CN_IPv6 | 50807 |
+| FR_IPv6 | 49714 |
+| NL | 47291 |
+| CA | 45323 |
+| UY_IPv6 | 43338 |
+| CN | 42584 |
+| JP_IPv6 | 39079 |
+| IN | 32814 |
 
 ---
 
-*This information was automatically updated by GitHub Actions on 2026-12-18T04:01:28+00:00*
+*This information was automatically updated by GitHub Actions on 2026-12-19T03:57:57+00:00*
