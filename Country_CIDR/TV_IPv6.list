@@ -1,7 +1,7 @@
 # TV IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 102 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 103 rules
 #
 IP-CIDR6,2400:3500::/32
 IP-CIDR6,2401:b60:1ee0::/44
@@ -105,3 +105,4 @@ IP-CIDR6,2a12:f381:fc00::/40
 IP-CIDR6,2a12:f382:fc00::/40
 IP-CIDR6,2a14:2d45:e100::/40
 IP-CIDR6,2a14:67c2:827::/48
+IP-CIDR6,2a14:c380:2b:e500::/56

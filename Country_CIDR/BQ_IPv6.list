@@ -1,7 +1,7 @@
 # BQ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 60 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 61 rules
 #
 IP-CIDR6,2401:b60:11b0::/44
 IP-CIDR6,2605:59c7:a000:1c4::/64
@@ -63,3 +63,4 @@ IP-CIDR6,2a10:24c4:e400::/44
 IP-CIDR6,2a12:f381:9c00::/40
 IP-CIDR6,2a12:f382:9c00::/40
 IP-CIDR6,2a14:2d45:1d00::/40
+IP-CIDR6,2a14:c380:2b:9a00::/56

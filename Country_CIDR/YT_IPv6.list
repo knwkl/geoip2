@@ -1,7 +1,7 @@
 # YT IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 69 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 70 rules
 #
 IP-CIDR6,2401:b60:1920::/44
 IP-CIDR6,2602:814:ffd4::/46
@@ -71,4 +71,5 @@ IP-CIDR6,2a12:f381:900::/40
 IP-CIDR6,2a12:f382:900::/40
 IP-CIDR6,2a13:a5c3:d170::/46
 IP-CIDR6,2a14:2d45:f400::/40
+IP-CIDR6,2a14:c380:2b:3100::/56
 IP-CIDR6,2c0f:3781:221f:fb00::/56

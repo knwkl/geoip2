@@ -1,7 +1,7 @@
 # JO IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 326 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 329 rules
 #
 IP-CIDR6,2001:470:19:bd::/64
 IP-CIDR6,2001:470:19:8ca::/64
@@ -329,3 +329,6 @@ IP-CIDR6,2a14:1a40::/29
 IP-CIDR6,2a14:2840::/29
 IP-CIDR6,2a14:2d45:7000::/40
 IP-CIDR6,2a14:67c2:89f::/48
+IP-CIDR6,2a14:c380:2a:7c00::/56
+IP-CIDR6,2a14:c380:2a:ea00::/56
+IP-CIDR6,2a14:c380:2b:7100::/56

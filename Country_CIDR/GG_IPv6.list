@@ -1,7 +1,7 @@
 # GG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 187 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 188 rules
 #
 IP-CIDR6,2001:470:24:320::/64
 IP-CIDR6,2001:470:36:d4::/64
@@ -190,3 +190,4 @@ IP-CIDR6,2a12:f382:c900::/40
 IP-CIDR6,2a13:a5c3:d0bc::/46
 IP-CIDR6,2a14:2d45:5000::/40
 IP-CIDR6,2a14:67c2:8b6::/48
+IP-CIDR6,2a14:c380:2b:eb00::/56

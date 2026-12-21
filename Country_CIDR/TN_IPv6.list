@@ -1,7 +1,7 @@
 # TN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 189 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 190 rules
 #
 IP-CIDR6,2001:1be0:102c::/56
 IP-CIDR6,2001:4350::/32
@@ -126,6 +126,7 @@ IP-CIDR6,2a13:b487:5020::/48
 IP-CIDR6,2a14:2d45:dd00::/40
 IP-CIDR6,2a14:67c1:b6dd::/48
 IP-CIDR6,2a14:67c2:888::/48
+IP-CIDR6,2a14:c380:2b:e100::/56
 IP-CIDR6,2c0f:4280::/32
 IP-CIDR6,2c0f:4840::/32
 IP-CIDR6,2c0f:65c0::/32

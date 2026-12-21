@@ -1,7 +1,7 @@
 # MH IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 80 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 81 rules
 #
 IP-CIDR6,2401:b60:18e0::/44
 IP-CIDR6,2405:400::/32
@@ -83,3 +83,4 @@ IP-CIDR6,2a12:f382:4c00::/40
 IP-CIDR6,2a13:9500:12e::/48
 IP-CIDR6,2a14:2d45:8e00::/40
 IP-CIDR6,2a14:67c2:8f3::/48
+IP-CIDR6,2a14:c380:2b:8b00::/56

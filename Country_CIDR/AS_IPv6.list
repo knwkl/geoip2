@@ -1,7 +1,7 @@
 # AS IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 209 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 210 rules
 #
 IP-CIDR6,2001:470:5:10b::/64
 IP-CIDR6,2001:470:19:cc::/64
@@ -212,3 +212,4 @@ IP-CIDR6,2a12:f381:8a00::/40
 IP-CIDR6,2a12:f382:8a00::/40
 IP-CIDR6,2a14:2d45:a00::/40
 IP-CIDR6,2a14:67c2:891::/48
+IP-CIDR6,2a14:c380:2b:400::/56

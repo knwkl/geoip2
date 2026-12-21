@@ -1,7 +1,7 @@
 # MA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 709 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 710 rules
 #
 IP-CIDR6,2001:978:2:89::12:2/128
 IP-CIDR6,2001:1be0:1080:b00::/56
@@ -247,6 +247,7 @@ IP-CIDR6,2a13:a5c3:d174::/46
 IP-CIDR6,2a13:a5c3:d1c4::/46
 IP-CIDR6,2a14:2d45:8800::/40
 IP-CIDR6,2a14:67c2:89d::/48
+IP-CIDR6,2a14:c380:2b:9100::/56
 IP-CIDR6,2a14:c380:327::/48
 IP-CIDR6,2c0e:6000::/24
 IP-CIDR6,2c0f:900::/32

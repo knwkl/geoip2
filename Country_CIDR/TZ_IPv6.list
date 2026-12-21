@@ -1,7 +1,7 @@
 # TZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 695 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 696 rules
 #
 IP-CIDR6,2001:41a8:3020::/48
 IP-CIDR6,2001:4258::/95
@@ -334,6 +334,7 @@ IP-CIDR6,2a13:9500:1e4:2ad::/64
 IP-CIDR6,2a13:a5c3:d1b4::/46
 IP-CIDR6,2a14:2d45:e300::/40
 IP-CIDR6,2a14:67c2:81a::/48
+IP-CIDR6,2a14:c380:2b:ee00::/56
 IP-CIDR6,2c0f:120::/32
 IP-CIDR6,2c0f:280::/32
 IP-CIDR6,2c0f:320::/32

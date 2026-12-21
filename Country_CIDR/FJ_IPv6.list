@@ -1,7 +1,7 @@
 # FJ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 164 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 169 rules
 #
 IP-CIDR6,2001:dd8::/48
 IP-CIDR6,2001:df0:91::/48
@@ -167,3 +167,8 @@ IP-CIDR6,2a13:b487:5015::/48
 IP-CIDR6,2a14:2d45:4600::/40
 IP-CIDR6,2a14:67c1:b645::/48
 IP-CIDR6,2a14:67c2:8cf::/48
+IP-CIDR6,2a14:c380:2a:3900::/56
+IP-CIDR6,2a14:c380:2a:5300::/56
+IP-CIDR6,2a14:c380:2a:a700::/56
+IP-CIDR6,2a14:c380:2a:c100::/56
+IP-CIDR6,2a14:c380:2b:4700::/56

@@ -1,7 +1,7 @@
 # HN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 419 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 422 rules
 #
 IP-CIDR6,2001:470:19:58d::/64
 IP-CIDR6,2001:470:1f2b:f2::/64
@@ -422,3 +422,6 @@ IP-CIDR6,2a12:f382:d600::/40
 IP-CIDR6,2a13:241:2100::/40
 IP-CIDR6,2a14:2d45:6000::/40
 IP-CIDR6,2a14:67c2:8db::/48
+IP-CIDR6,2a14:c380:2a:2c00::/56
+IP-CIDR6,2a14:c380:2a:9a00::/56
+IP-CIDR6,2a14:c380:2b:6200::/56

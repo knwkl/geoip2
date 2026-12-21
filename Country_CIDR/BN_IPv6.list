@@ -1,7 +1,7 @@
 # BN IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 88 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 89 rules
 #
 IP-CIDR6,2001:df1:ba00::/48
 IP-CIDR6,2001:df1:f800::/48
@@ -91,3 +91,4 @@ IP-CIDR6,2a13:b487:5009::/48
 IP-CIDR6,2a14:2d45:1b00::/40
 IP-CIDR6,2a14:67c1:b61c::/48
 IP-CIDR6,2a14:67c2:8d1::/48
+IP-CIDR6,2a14:c380:2b:1d00::/56

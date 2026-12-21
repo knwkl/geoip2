@@ -1,7 +1,7 @@
 # TF IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-20T03:46:11+00:00
-# Total: 26 rules
+# Updated: 2026-12-21T04:05:36+00:00
+# Total: 27 rules
 #
 IP-CIDR6,2401:b60:14d0::/44
 IP-CIDR6,2602:814:ff5c::/46
@@ -29,3 +29,4 @@ IP-CIDR6,2a12:f382:e700::/40
 IP-CIDR6,2a13:b487:503a::/48
 IP-CIDR6,2a14:2d45:d600::/40
 IP-CIDR6,2a14:67c1:b6d6::/48
+IP-CIDR6,2a14:c380:2b:4d00::/56
