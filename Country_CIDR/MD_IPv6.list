@@ -1,13 +1,9 @@
 # MD IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-21T04:05:36+00:00
-# Total: 957 rules
+# Updated: 2026-12-22T05:40:15+00:00
+# Total: 953 rules
 #
 IP-CIDR6,2001:470:1:4c::2/128
-IP-CIDR6,2001:470:24:1e6::/64
-IP-CIDR6,2001:470:24:4ed::/64
-IP-CIDR6,2001:470:24:590::/64
-IP-CIDR6,2001:470:71:77b::/64
 IP-CIDR6,2001:470:1a2b::/48
 IP-CIDR6,2001:470:1f13:448::/64
 IP-CIDR6,2001:470:1f21:b5::/64

@@ -1,6 +1,6 @@
 # LY IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-21T04:05:36+00:00
+# Updated: 2026-12-22T05:40:15+00:00
 # Total: 243 rules
 #
 IP-CIDR,5.23.0.72/32

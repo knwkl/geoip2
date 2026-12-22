@@ -1,6 +1,6 @@
 # BH IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-21T04:05:36+00:00
+# Updated: 2026-12-22T05:40:15+00:00
 # Total: 320 rules
 #
 IP-CIDR6,2001:500:15:5900::/56

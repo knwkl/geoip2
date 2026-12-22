@@ -1,7 +1,7 @@
 # LI IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-21T04:05:36+00:00
-# Total: 403 rules
+# Updated: 2026-12-22T05:40:15+00:00
+# Total: 404 rules
 #
 IP-CIDR6,2001:470:36:10c::/64
 IP-CIDR6,2001:470:1f0b:b7::/64
@@ -193,6 +193,7 @@ IP-CIDR6,2a00:da60:ac0::/44
 IP-CIDR6,2a00:da60:ad0::/45
 IP-CIDR6,2a00:da60:ad8::/46
 IP-CIDR6,2a00:da60:adc::/47
+IP-CIDR6,2a00:da60:ade::/48
 IP-CIDR6,2a00:da60:adf::/48
 IP-CIDR6,2a00:da60:ae0::/43
 IP-CIDR6,2a00:da60:b00::/40
