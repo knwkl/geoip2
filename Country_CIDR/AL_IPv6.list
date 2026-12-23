@@ -1,6 +1,6 @@
 # AL IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-22T05:40:15+00:00
+# Updated: 2026-12-23T04:53:53+00:00
 # Total: 1285 rules
 #
 IP-CIDR6,2001:470:0:18d::/64
