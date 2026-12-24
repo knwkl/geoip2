@@ -1,7 +1,7 @@
 # SG IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-23T04:53:53+00:00
-# Total: 55052 rules
+# Updated: 2026-12-24T04:58:34+00:00
+# Total: 55053 rules
 #
 IP-CIDR6,2001:200:901:5d2f::/64
 IP-CIDR6,2001:208::/32
@@ -43806,7 +43806,8 @@ IP-CIDR6,240d:c010:1ba:2000::/51
 IP-CIDR6,240d:c010:1ba:4000::/50
 IP-CIDR6,240d:c010:1ba:8000::/49
 IP-CIDR6,240d:c010:1bd::/48
-IP-CIDR6,240d:c010:1be::/47
+IP-CIDR6,240d:c010:1be::/48
+IP-CIDR6,240d:c010:1bf::/48
 IP-CIDR6,240d:c010:1c0:4::/62
 IP-CIDR6,240d:c010:1c0:8::/61
 IP-CIDR6,240d:c010:1c0:10::/60

@@ -1,6 +1,6 @@
 # MU IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-23T04:53:53+00:00
+# Updated: 2026-12-24T04:58:34+00:00
 # Total: 1542 rules
 #
 IP-CIDR,5.62.63.8/30

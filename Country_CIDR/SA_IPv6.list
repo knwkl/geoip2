@@ -1,7 +1,7 @@
 # SA IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-23T04:53:53+00:00
-# Total: 2575 rules
+# Updated: 2026-12-24T04:58:34+00:00
+# Total: 2576 rules
 #
 IP-CIDR6,2001:470:19:500::/64
 IP-CIDR6,2001:470:36:37e::/64
@@ -2454,7 +2454,8 @@ IP-CIDR6,2a0f:85c1:d01:fff0::/61
 IP-CIDR6,2a0f:85c1:d01:fff8::/62
 IP-CIDR6,2a0f:85c1:d01:fffc::/63
 IP-CIDR6,2a0f:85c1:d01:fffe::/64
-IP-CIDR6,2a0f:85c1:d02::/47
+IP-CIDR6,2a0f:85c1:d02::/48
+IP-CIDR6,2a0f:85c1:d03::/48
 IP-CIDR6,2a0f:85c1:d04::/48
 IP-CIDR6,2a0f:85c1:d05::/48
 IP-CIDR6,2a0f:85c1:d06::/47

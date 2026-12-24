@@ -1,6 +1,6 @@
 # CK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-23T04:53:53+00:00
+# Updated: 2026-12-24T04:58:34+00:00
 # Total: 80 rules
 #
 IP-CIDR6,2401:b60:1340::/44

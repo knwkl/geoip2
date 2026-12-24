@@ -1,7 +1,7 @@
 # DK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-23T04:53:53+00:00
-# Total: 4467 rules
+# Updated: 2026-12-24T04:58:34+00:00
+# Total: 4474 rules
 #
 IP-CIDR6,2001:470:0:507::/64
 IP-CIDR6,2001:470:0:51a::1/128
@@ -4200,7 +4200,14 @@ IP-CIDR6,2a0e:8f02:227d::/48
 IP-CIDR6,2a0e:8f02:f034::/48
 IP-CIDR6,2a0e:8f02:f059::/48
 IP-CIDR6,2a0e:97c0:ae0::/44
-IP-CIDR6,2a0e:a780::/29
+IP-CIDR6,2a0e:a780::/32
+IP-CIDR6,2a0e:a781::/32
+IP-CIDR6,2a0e:a782::/32
+IP-CIDR6,2a0e:a783::/32
+IP-CIDR6,2a0e:a784::/32
+IP-CIDR6,2a0e:a785::/32
+IP-CIDR6,2a0e:a786::/32
+IP-CIDR6,2a0e:a787::/32
 IP-CIDR6,2a0e:acc0:ac48::/48
 IP-CIDR6,2a0e:b107:127::/48
 IP-CIDR6,2a0e:b107:990::/44
