@@ -1,6 +1,6 @@
 # UG IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-24T04:58:34+00:00
+# Updated: 2026-12-25T04:45:43+00:00
 # Total: 1132 rules
 #
 IP-CIDR,2.17.248.0/24

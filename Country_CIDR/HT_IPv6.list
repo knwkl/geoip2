@@ -1,6 +1,6 @@
 # HT IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-24T04:58:34+00:00
+# Updated: 2026-12-25T04:45:43+00:00
 # Total: 113 rules
 #
 IP-CIDR6,2001:470:19:4b0::/64

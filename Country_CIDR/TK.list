@@ -1,6 +1,6 @@
 # TK IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-24T04:58:34+00:00
+# Updated: 2026-12-25T04:45:43+00:00
 # Total: 42 rules
 #
 IP-CIDR,5.62.56.224/30

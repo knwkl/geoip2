@@ -1,7 +1,7 @@
 # RU IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-24T04:58:34+00:00
-# Total: 23217 rules
+# Updated: 2026-12-25T04:45:43+00:00
+# Total: 23216 rules
 #
 IP-CIDR6,2001:470:12:7f::/64
 IP-CIDR6,2001:470:19:b::/64
@@ -6906,8 +6906,7 @@ IP-CIDR6,2a01:9f60::/32
 IP-CIDR6,2a01:a280::/46
 IP-CIDR6,2a01:a280:4::/48
 IP-CIDR6,2a01:a280:5::/48
-IP-CIDR6,2a01:a280:6::/48
-IP-CIDR6,2a01:a280:7::/48
+IP-CIDR6,2a01:a280:6::/47
 IP-CIDR6,2a01:a280:8::/45
 IP-CIDR6,2a01:a280:10::/44
 IP-CIDR6,2a01:a280:20::/43
