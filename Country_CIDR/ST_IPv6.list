@@ -1,11 +1,8 @@
 # ST IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-25T04:45:43+00:00
-# Total: 82 rules
+# Updated: 2026-12-26T04:42:45+00:00
+# Total: 78 rules
 #
-IP-CIDR6,2001:470:19:5a::/64
-IP-CIDR6,2001:470:36:19e::/64
-IP-CIDR6,2001:470:36:2bd::/64
 IP-CIDR6,2001:470:48b1::/48
 IP-CIDR6,2001:470:4a0d::/48
 IP-CIDR6,2001:470:84b9::/48
@@ -83,5 +80,4 @@ IP-CIDR6,2a13:b487:5038::/48
 IP-CIDR6,2a14:2d45:cf00::/40
 IP-CIDR6,2a14:67c1:b6cf::/48
 IP-CIDR6,2a14:67c2:865::/48
-IP-CIDR6,2a14:c380:2b:c300::/56
 IP-CIDR6,2c0f:fa88::/32

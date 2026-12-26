@@ -1,7 +1,7 @@
 # CC IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-25T04:45:43+00:00
-# Total: 31 rules
+# Updated: 2026-12-26T04:42:45+00:00
+# Total: 30 rules
 #
 IP-CIDR6,2401:b60:12f0::/44
 IP-CIDR6,2602:814:fc98::/46
@@ -33,4 +33,3 @@ IP-CIDR6,2a13:a5c3:d428::/46
 IP-CIDR6,2a13:b487:5033::/48
 IP-CIDR6,2a14:2d45:2600::/40
 IP-CIDR6,2a14:67c1:b625::/48
-IP-CIDR6,2a14:c380:2b:2e00::/56

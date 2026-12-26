@@ -1,7 +1,7 @@
 # CV IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-25T04:45:43+00:00
-# Total: 125 rules
+# Updated: 2026-12-26T04:42:45+00:00
+# Total: 124 rules
 #
 IP-CIDR6,2001:b18:cccc::1031/128
 IP-CIDR6,2001:2035:0:2cdb::/64
@@ -124,7 +124,6 @@ IP-CIDR6,2a13:241:d00::/40
 IP-CIDR6,2a13:a5c3:d118::/46
 IP-CIDR6,2a14:2d45:3300::/40
 IP-CIDR6,2a14:67c2:877::/48
-IP-CIDR6,2a14:c380:2b:2500::/56
 IP-CIDR6,2c0f:f420::/32
 IP-CIDR6,2c0f:f438::/32
 IP-CIDR6,2c0f:f498::/32

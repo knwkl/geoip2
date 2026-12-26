@@ -1,7 +1,7 @@
 # KY IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-25T04:45:43+00:00
-# Total: 80 rules
+# Updated: 2026-12-26T04:42:45+00:00
+# Total: 77 rules
 #
 IP-CIDR6,2001:3786:5003:300::/56
 IP-CIDR6,2401:b60:1290::/44
@@ -80,6 +80,3 @@ IP-CIDR6,2a12:f382:6f00::/40
 IP-CIDR6,2a13:241:e00::/40
 IP-CIDR6,2a14:2d45:7b00::/40
 IP-CIDR6,2a14:67c2:80a::/48
-IP-CIDR6,2a14:c380:2a:1a00::/56
-IP-CIDR6,2a14:c380:2a:8800::/56
-IP-CIDR6,2a14:c380:2b:2600::/56

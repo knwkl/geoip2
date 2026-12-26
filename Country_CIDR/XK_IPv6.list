@@ -1,15 +1,13 @@
 # XK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-25T04:45:43+00:00
-# Total: 77 rules
+# Updated: 2026-12-26T04:42:45+00:00
+# Total: 76 rules
 #
 IP-CIDR6,2001:7f8:16a::/48
 IP-CIDR6,2001:3782::/32
 IP-CIDR6,2001:3784::/32
 IP-CIDR6,2001:3a80::/29
 IP-CIDR6,2400:cb00:1415::/48
-IP-CIDR6,2620:0:1cff:dead:bef1:100:4:bb7/128
-IP-CIDR6,2620:0:1cff:dead:bef1:100:12:bcd/128
 IP-CIDR6,2a00:73a0::/32
 IP-CIDR6,2a02:26f7:dc80:d887::/64
 IP-CIDR6,2a02:26f7:dc80:d8a2::/64
@@ -80,3 +78,4 @@ IP-CIDR6,2a12:4041:8000::/33
 IP-CIDR6,2a12:4042::/31
 IP-CIDR6,2a13:c8c3:e8ff::/48
 IP-CIDR6,2a14:3400::/30
+IP-CIDR6,2a14:3dc0::/29
