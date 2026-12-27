@@ -1,6 +1,6 @@
 # EG IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-26T04:42:45+00:00
+# Updated: 2026-12-27T04:29:21+00:00
 # Total: 2117 rules
 #
 IP-CIDR,2.21.128.0/22

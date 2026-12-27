@@ -1,7 +1,7 @@
 # AU IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-26T04:42:45+00:00
-# Total: 110616 rules
+# Updated: 2026-12-27T04:29:21+00:00
+# Total: 110615 rules
 #
 IP-CIDR6,2001:201::/32
 IP-CIDR6,2001:202::/31
@@ -110216,8 +110216,7 @@ IP-CIDR6,2a0c:9a40:8ce0::/48
 IP-CIDR6,2a0c:9a40:8f00::/48
 IP-CIDR6,2a0c:9a40:8f10::/45
 IP-CIDR6,2a0c:9a40:8f18::/46
-IP-CIDR6,2a0c:9a40:8f1c::/47
-IP-CIDR6,2a0c:9a40:8f1e::/47
+IP-CIDR6,2a0c:9a40:8f1c::/46
 IP-CIDR6,2a0c:9a40:95e5::/48
 IP-CIDR6,2a0c:9a40:9c00::/41
 IP-CIDR6,2a0c:9a40:9c80::/42
