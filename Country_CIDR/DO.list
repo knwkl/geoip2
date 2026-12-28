@@ -1,6 +1,6 @@
 # DO IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-27T04:29:21+00:00
+# Updated: 2026-12-28T04:54:37+00:00
 # Total: 1052 rules
 #
 IP-CIDR,2.152.6.0/23
