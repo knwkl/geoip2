@@ -1,7 +1,7 @@
 # PS IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-28T04:54:37+00:00
-# Total: 254 rules
+# Updated: 2026-12-29T05:59:59+00:00
+# Total: 253 rules
 #
 IP-CIDR6,2001:668:0:3:ffff:1:0:289e/128
 IP-CIDR6,2001:668:0:3:ffff:1:0:2bd6/128
@@ -252,7 +252,6 @@ IP-CIDR6,2a13:9500:64::/48
 IP-CIDR6,2a13:9500:1e4:a4::/64
 IP-CIDR6,2a13:9500:1e4:b25::/64
 IP-CIDR6,2a13:a5c3:d64c::/46
-IP-CIDR6,2a13:a5c7:3134::/48
 IP-CIDR6,2a13:a5c7:31cf::/48
 IP-CIDR6,2a13:b487:5036::/48
 IP-CIDR6,2a14:67c1:b6b5::/48

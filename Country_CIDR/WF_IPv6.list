@@ -1,7 +1,7 @@
 # WF IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-28T04:54:37+00:00
-# Total: 74 rules
+# Updated: 2026-12-29T05:59:59+00:00
+# Total: 76 rules
 #
 IP-CIDR6,2401:b60:1fc0::/44
 IP-CIDR6,2406:2540::/32
@@ -67,6 +67,8 @@ IP-CIDR6,2a09:bac4:1788::/45
 IP-CIDR6,2a09:bac5:d478::/45
 IP-CIDR6,2a09:bac6:d478::/45
 IP-CIDR6,2a0a:6040:3a00::/40
+IP-CIDR6,2a0a:6044:66f6::/47
+IP-CIDR6,2a0a:6044:66f8::/45
 IP-CIDR6,2a0d:2684:f3::/48
 IP-CIDR6,2a0f:1cc1:feb0::/44
 IP-CIDR6,2a10:24c0:334::/48
