@@ -1,6 +1,6 @@
 # NP IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-29T05:59:59+00:00
+# Updated: 2026-12-30T05:03:02+00:00
 # Total: 445 rules
 #
 IP-CIDR6,2001:dd8:7::/48

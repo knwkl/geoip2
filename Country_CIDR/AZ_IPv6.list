@@ -1,7 +1,7 @@
 # AZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-29T05:59:59+00:00
-# Total: 451 rules
+# Updated: 2026-12-30T05:03:02+00:00
+# Total: 452 rules
 #
 IP-CIDR6,2001:470:1d:bc::/64
 IP-CIDR6,2001:470:1d:2d8::/64
@@ -451,6 +451,7 @@ IP-CIDR6,2a13:a5c3:d408::/46
 IP-CIDR6,2a13:b487:502c::/48
 IP-CIDR6,2a14:2d45:f00::/40
 IP-CIDR6,2a14:3980::/29
+IP-CIDR6,2a14:6782:5000::/48
 IP-CIDR6,2a14:67c1:b610::/48
 IP-CIDR6,2a14:67c2:82f::/48
 IP-CIDR6,2a14:de00::/29
