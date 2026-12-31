@@ -1,7 +1,7 @@
 # SK IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-30T05:03:02+00:00
-# Total: 1741 rules
+# Updated: 2026-12-31T05:07:26+00:00
+# Total: 1742 rules
 #
 IP-CIDR6,2001:438:ffff::407d:1c77/128
 IP-CIDR6,2001:470:0:2c0::/64
@@ -1742,5 +1742,6 @@ IP-CIDR6,2a14:1a00::/29
 IP-CIDR6,2a14:2cc0::/29
 IP-CIDR6,2a14:2d45:c800::/40
 IP-CIDR6,2a14:5980::/29
+IP-CIDR6,2a14:7583:8e00::/40
 IP-CIDR6,2a14:7583:fc4a::/48
 IP-CIDR6,2a14:9d80::/29

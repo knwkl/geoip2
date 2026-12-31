@@ -1,7 +1,7 @@
 # CZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-30T05:03:02+00:00
-# Total: 9469 rules
+# Updated: 2026-12-31T05:07:26+00:00
+# Total: 9470 rules
 #
 IP-CIDR6,2001:470:0:6fb::/64
 IP-CIDR6,2001:470:1:2ce::/64
@@ -5753,6 +5753,7 @@ IP-CIDR6,2a0f:6284:6a4::/46
 IP-CIDR6,2a0f:6284:6a8::/45
 IP-CIDR6,2a0f:6284:6b0::/44
 IP-CIDR6,2a0f:6284:6c0::/42
+IP-CIDR6,2a0f:6284:d00::/44
 IP-CIDR6,2a0f:6284:d14::/46
 IP-CIDR6,2a0f:6284:d18::/45
 IP-CIDR6,2a0f:6284:d20::/43
