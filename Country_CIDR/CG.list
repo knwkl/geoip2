@@ -1,6 +1,6 @@
 # CG IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-31T05:07:26+00:00
+# Updated: 2027-01-01T05:31:24+00:00
 # Total: 146 rules
 #
 IP-CIDR,5.62.63.76/30

@@ -1,7 +1,7 @@
 # NZ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2026-12-31T05:07:26+00:00
-# Total: 5461 rules
+# Updated: 2027-01-01T05:31:24+00:00
+# Total: 5462 rules
 #
 IP-CIDR6,2001:470:0:286::2/128
 IP-CIDR6,2001:470:0:2ac::2/128
@@ -5171,7 +5171,8 @@ IP-CIDR6,2a0b:e45:2000::/35
 IP-CIDR6,2a0b:e45:4000::/34
 IP-CIDR6,2a0b:e45:8000::/33
 IP-CIDR6,2a0b:e46::/48
-IP-CIDR6,2a0b:e46:2::/47
+IP-CIDR6,2a0b:e46:2::/48
+IP-CIDR6,2a0b:e46:3::/48
 IP-CIDR6,2a0b:e46:4::/46
 IP-CIDR6,2a0b:e46:8::/45
 IP-CIDR6,2a0b:e46:10::/44
