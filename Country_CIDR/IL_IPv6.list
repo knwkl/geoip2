@@ -1,7 +1,7 @@
 # IL IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2027-01-01T05:31:24+00:00
-# Total: 3691 rules
+# Updated: 2027-01-02T04:57:11+00:00
+# Total: 3694 rules
 #
 IP-CIDR6,2001:420:8e::/48
 IP-CIDR6,2001:420:4480::/46
@@ -2839,6 +2839,9 @@ IP-CIDR6,2a09:bac0:1000:1d19::/64
 IP-CIDR6,2a09:bac0:1000:1d61::/64
 IP-CIDR6,2a09:bac0:1000:1db7::/64
 IP-CIDR6,2a09:bac0:1000:1dd7::/64
+IP-CIDR6,2a09:bac0:1000:1e0b::/64
+IP-CIDR6,2a09:bac0:1000:1e28::/64
+IP-CIDR6,2a09:bac0:1000:1e35::/64
 IP-CIDR6,2a09:bac0:1000:200e::/64
 IP-CIDR6,2a09:bac0:1001:156::/64
 IP-CIDR6,2a09:bac0:1001:204::/64

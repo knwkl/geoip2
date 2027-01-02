@@ -1,7 +1,7 @@
 # MT IPv4 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2027-01-01T05:31:24+00:00
-# Total: 505 rules
+# Updated: 2027-01-02T04:57:11+00:00
+# Total: 506 rules
 #
 IP-CIDR,2.59.131.0/24
 IP-CIDR,5.62.63.0/30
@@ -30,6 +30,7 @@ IP-CIDR,37.233.126.0/23
 IP-CIDR,38.108.97.0/24
 IP-CIDR,38.109.66.0/25
 IP-CIDR,45.9.100.0/22
+IP-CIDR,45.159.111.182/32
 IP-CIDR,45.199.183.0/24
 IP-CIDR,46.11.0.0/16
 IP-CIDR,46.54.0.0/17

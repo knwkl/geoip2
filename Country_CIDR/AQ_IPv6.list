@@ -1,7 +1,7 @@
 # AQ IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2027-01-01T05:31:24+00:00
-# Total: 287 rules
+# Updated: 2027-01-02T04:57:11+00:00
+# Total: 288 rules
 #
 IP-CIDR6,2401:b60:1080::/44
 IP-CIDR6,2401:b60:1a10::/44
@@ -282,6 +282,7 @@ IP-CIDR6,2a14:67c1:a061::/48
 IP-CIDR6,2a14:67c1:b066:2222::/64
 IP-CIDR6,2a14:67c1:b066:3333::/64
 IP-CIDR6,2a14:67c1:b609::/48
+IP-CIDR6,2a14:7581:a601::/48
 IP-CIDR6,2a14:7583:e0e0:7da::/64
 IP-CIDR6,2a14:7583:efb2::/48
 IP-CIDR6,2a14:7583:efe7::/48

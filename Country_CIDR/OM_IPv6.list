@@ -1,7 +1,7 @@
 # OM IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2027-01-01T05:31:24+00:00
-# Total: 1239 rules
+# Updated: 2027-01-02T04:57:11+00:00
+# Total: 1238 rules
 #
 IP-CIDR6,2001:470:1d:36e::/64
 IP-CIDR6,2001:470:1f13:a7::/64
@@ -1146,7 +1146,6 @@ IP-CIDR6,2a06:dac0:8000::/33
 IP-CIDR6,2a06:dac1::/32
 IP-CIDR6,2a06:dac2::/31
 IP-CIDR6,2a06:dac4::/30
-IP-CIDR6,2a07:bb00::/29
 IP-CIDR6,2a07:d887:aa00::/40
 IP-CIDR6,2a07:f101:0:85::/64
 IP-CIDR6,2a09:5580::/32

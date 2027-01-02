@@ -1,7 +1,7 @@
 # CD IPv6 Surge Ruleset
 # Data source: ipinfo.io (IPInfo Lite)
-# Updated: 2027-01-01T05:31:24+00:00
-# Total: 198 rules
+# Updated: 2027-01-02T04:57:11+00:00
+# Total: 199 rules
 #
 IP-CIDR6,2001:43f8:3c0::/47
 IP-CIDR6,2001:43f8:1460::/48
@@ -150,6 +150,7 @@ IP-CIDR6,2c0f:e04::/30
 IP-CIDR6,2c0f:e08::/29
 IP-CIDR6,2c0f:fc0::/32
 IP-CIDR6,2c0f:19c0::/32
+IP-CIDR6,2c0f:21a0::/32
 IP-CIDR6,2c0f:4400::/32
 IP-CIDR6,2c0f:5bc0::/32
 IP-CIDR6,2c0f:60c0::/32
